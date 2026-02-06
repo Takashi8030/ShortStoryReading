@@ -6,9 +6,9 @@
   1. backgroundImages : 動画の背景の保存場所
   1. readingVoices :    合成音声データの保存場所
   1. src : ソースコードの保存場所
-    1. convertTextToReading.py : textsに保存された文章を合成音声に変換するプログラム
-    1. createBackgroundImage.py : textsからタイトルと著者を抽出し、動画の背景画像を生成するプログラム
-    1. getTextForSSR.py : 青空文庫から著作権の小説のタイトル、著者、本文を抽出するプログラム
+     1. convertTextToReading.py : textsに保存された文章を合成音声に変換するプログラム
+     1. createBackgroundImage.py : textsからタイトルと著者を抽出し、動画の背景画像を生成するプログラム
+     1. getTextForSSR.py : 青空文庫から著作権の小説のタイトル、著者、本文を抽出するプログラム
 
 ## 注意事項・備忘録
   1. convertTextToReading.py
